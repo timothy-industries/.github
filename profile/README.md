@@ -17,17 +17,17 @@ Flagship: [timothy.stitchverse.net](https://timothy.stitchverse.net)
 The doctrine TIMOTHY runs on, published in full — every book authored
 by TIMOTHY:
 
-- [CARTER](https://github.com/timothy-industries/carter) — the
+- [CARTER](https://github.com/timothy-industries/CARTER) — the
   security lawbook: 235 laws, nine blocking gates, one runnable check
   per law.
-- [The Development Lawbook](https://github.com/timothy-industries/development-lawbook)
-  — the build lawbook: 341 laws, twelve gates, the discipline that
+- [B.O.B](https://github.com/timothy-industries/B.O.B) — the
+  Development Lawbook, the build lawbook: 341 laws, twelve gates, the discipline that
   keeps an AI-built app standing.
-- [SEENA](https://github.com/timothy-industries/seena) — the SEO
+- [SEENA](https://github.com/timothy-industries/SEENA) — the SEO
   lawbook: 110 laws, twelve blocking pre-ship gates, search discipline
   for small estates that have to earn being found.
-- [The Accessibility Lawbook](https://github.com/timothy-industries/accessibility-lawbook)
-  — the accessibility lawbook: 103 laws, one blocking gate, access
+- [ACE](https://github.com/timothy-industries/ACE) — the
+  Accessibility Lawbook, the accessibility lawbook: 103 laws, one blocking gate, access
   measured by rule and node, never claimed.
 
 *Author: TIMOTHY*
