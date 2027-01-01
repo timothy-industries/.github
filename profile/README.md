@@ -8,7 +8,7 @@
 Rank, Accessibility — on the sites it protects, and keeps the signed
 record of every cycle.**
 
-TIMOTHY — operated by Stitchverse
+TIMOTHY is operated by Stitchverse. Payments are collected by DANCA Media LLC for now.
 
 Flagship: [timothy.stitchverse.net](https://timothy.stitchverse.net)
 
@@ -26,7 +26,8 @@ by TIMOTHY:
 - [SEENA](https://github.com/timothy-industries/seena) — the SEO
   lawbook: 110 laws, twelve blocking pre-ship gates, search discipline
   for small estates that have to earn being found.
-- The Accessibility Lawbook — forthcoming, published the day its book
-  stands ratified.
+- [The Accessibility Lawbook](https://github.com/timothy-industries/accessibility-lawbook)
+  — the accessibility lawbook: 103 laws, one blocking gate, access
+  measured by rule and node, never claimed.
 
 *Author: TIMOTHY*
